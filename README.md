@@ -1,39 +1,40 @@
-![HyperOS-Torch-Hold · 1.0](cover.svg)
+<p align="center"><img src="cover.svg" width="680" alt="HyperOS Torch Hold cover"></p>
 
-# HyperOS-Torch-Hold
+# HyperOS Torch Hold — flashlight toggle on Power hold
 
-[Русский](#русский) · [English](#english) · **[Релиз / Release 1.0](https://github.com/mchipta/HyperOS-Torch-Hold/releases/tag/v1.0)** · [SHA-256](SHA256SUMS.txt)
+Hold the physical power button to toggle the stock flashlight. Default threshold: 600 ms. Magisk’s module action also toggles the light.
 
-## Русский
+[![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Torch-Hold?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Torch-Hold/stargazers)
 
-> Удерживай кнопку питания, чтобы включить или выключить штатный фонарик Xiaomi.
+**[Download ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest)** · Magisk · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
-Удержание по умолчанию 600 мс. Кнопка действия в Magisk тоже переключает фонарик.
+## Install & activate
 
-**Установка**
+1. Download the **module ZIP** from [Release assets](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest). Do not extract it.
+2. Open **Magisk → Modules → Install from storage** and select the ZIP. No LSPosed is needed.
+3. Reboot and hold Power. If this also launches the assistant, disable that shortcut in system settings.
 
-Установи ZIP в Magisk и перезагрузи телефон. Если вместе с фонариком запускается ассистент, выключи его запуск по удержанию питания.
+## Compatibility & rollback
 
-Целевая сборка: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
+**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
 
-Откат: Отключи модуль в Magisk и перезагрузи телефон.
+**Rollback:** Disable this module in Magisk and reboot.
 
-mchipta. Независимый проект, не связан с Xiaomi или Apple.
+<details>
+<summary><strong>Русская версия</strong></summary>
 
----
+Удержание физической кнопки питания переключает штатный фонарик. Порог по умолчанию — 600 мс. Кнопка действия в Magisk тоже переключает фонарик.
 
-## English
+**Установка и активация**
 
-> Hold Power to toggle Xiaomi’s stock flashlight.
+1. Скачай **ZIP модуля** из [Assets релиза](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest), не распаковывай.
+2. Открой **Magisk → Модули → Установить из хранилища** и выбери ZIP. LSPosed не нужен.
+3. Перезагрузи телефон и удержи кнопку питания. Если одновременно открывается ассистент, выключи его запуск по удержанию в настройках.
 
-The default hold is 600 ms. Magisk’s module action also toggles the flashlight.
+**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
-**Installation**
+**Откат.** Отключи этот модуль в Magisk и перезагрузи телефон.
 
-Install the ZIP from Magisk, then reboot. Disable the assistant on Power hold in system settings if both actions fire.
+</details>
 
-Target: Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
-
-Rollback: Disable the module in Magisk and reboot.
-
-mchipta. Independent project, not affiliated with Xiaomi or Apple.
+[Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
