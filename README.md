@@ -1,6 +1,10 @@
+# HyperOS Torch Hold — flashlight toggle on Power hold
+
+**[English](#english) · [Русская версия](#русская-версия)**
+
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Torch Hold cover"></p>
 
-# HyperOS Torch Hold — flashlight toggle on Power hold
+## English
 
 Hold the physical power button to toggle the stock flashlight. Default threshold: 600 ms. Magisk’s module action also toggles the light.
 
@@ -26,8 +30,9 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 
 **Rollback:** Disable this module in Magisk and reboot.
 
-<details>
-<summary><strong>Русская версия</strong></summary>
+---
+
+## Русская версия
 
 Удержание физической кнопки питания переключает штатный фонарик. Порог по умолчанию — 600 мс. Кнопка действия в Magisk тоже переключает фонарик.
 
@@ -40,8 +45,6 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 **Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
 
 **Откат.** Отключи этот модуль в Magisk и перезагрузи телефон.
-
-</details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
 
