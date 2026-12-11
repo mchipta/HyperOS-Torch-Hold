@@ -8,6 +8,12 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 
 **[Download ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest)** · Magisk · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
 
+## How it works
+
+<p align="center"><img src="preview.svg" width="700" alt="TORCH HOLD illustrative preview, not a device screenshot"></p>
+
+*Illustration of the feature, not a screenshot from a device.*
+
 ## Install & activate
 
 1. Download the **module ZIP** from [Release assets](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest). Do not extract it.
@@ -38,3 +44,7 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 </details>
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
+
+## More modules
+
+[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [System Sounds](https://github.com/mchipta/HyperOS-System-Sounds) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
