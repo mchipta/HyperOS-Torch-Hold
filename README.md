@@ -4,7 +4,7 @@
 
 **[English](#english) · [Русская версия](#русская-версия)**
 
-<p align="center"><img src="cover.svg" width="680" alt="HyperOS Torch Hold cover"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/mchipta/HyperOS-Lab/main/covers/torch-hold.jpg" width="680" alt="HyperOS Torch Hold cover"></p>
 
 ## English
 
@@ -12,7 +12,7 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 
 [![GitHub stars](https://img.shields.io/github/stars/mchipta/HyperOS-Torch-Hold?style=flat&color=5c70d6)](https://github.com/mchipta/HyperOS-Torch-Hold/stargazers)
 
-**[Download ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest)** · Magisk · [All modules](https://github.com/mchipta/HyperOS-Mod-Atlas)
+**[Download ZIP](https://github.com/mchipta/HyperOS-Torch-Hold/releases/latest)** · Magisk · [All modules](https://github.com/mchipta/HyperOS-Lab)
 
 ## How it works
 
@@ -48,6 +48,6 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 
 ## More modules
 
-[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [System Sounds](https://github.com/mchipta/HyperOS-System-Sounds) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+[Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [System Sounds](https://github.com/mchipta/HyperOS-System-Sounds) · **[Full module catalog](https://github.com/mchipta/HyperOS-Lab)**
 
 **Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
