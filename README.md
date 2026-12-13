@@ -1,7 +1,5 @@
 # HyperOS Torch Hold — flashlight toggle on Power hold
 
-**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
-
 [![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
 
 **[English](#english) · [Русская версия](#русская-версия)**
@@ -28,9 +26,7 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 2. Open **Magisk → Modules → Install from storage** and select the ZIP. No LSPosed is needed.
 3. Reboot and hold Power. If this also launches the assistant, disable that shortcut in system settings.
 
-## Compatibility & rollback
-
-**Target:** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Other builds are not confirmed.
+## Rollback
 
 **Rollback:** Disable this module in Magisk and reboot.
 
@@ -46,8 +42,6 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 2. Открой **Magisk → Модули → Установить из хранилища** и выбери ZIP. LSPosed не нужен.
 3. Перезагрузи телефон и удержи кнопку питания. Если одновременно открывается ассистент, выключи его запуск по удержанию в настройках.
 
-**Совместимость.** Redmi Note 14 Pro 4G, HyperOS Global 4.0.2.0. Другие сборки не подтверждены.
-
 **Откат.** Отключи этот модуль в Magisk и перезагрузи телефон.
 
 [Changelog](CHANGELOG.md) · [SHA-256 checksums](SHA256SUMS.txt)
@@ -55,3 +49,5 @@ Hold the physical power button to toggle the stock flashlight. Default threshold
 ## More modules
 
 [Charge Ring](https://github.com/mchipta/HyperOS-Charge-Ring) · [System Sounds](https://github.com/mchipta/HyperOS-System-Sounds) · **[Full module catalog](https://github.com/mchipta/HyperOS-Mod-Atlas)**
+
+**Tested on / Проверялось на:** Redmi Note 14 Pro 4G, HyperOS Global `OS4.0.2.0.XOFMIXM`.
