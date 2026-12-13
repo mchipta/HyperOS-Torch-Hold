@@ -10,7 +10,5 @@
 <text x="93" y="93" fill="#FFE280" font-family="DejaVu Sans,sans-serif" font-size="18" letter-spacing="3">MCHIPTA  /  HYPEROS MODS</text>
 <text x="69" y="234" fill="#F6F7FF" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="70" letter-spacing="-2">Torch Hold</text>
 <path d="M72 272h685" stroke="#dfe5ff" stroke-opacity=".18"/>
-<text x="74" y="324" fill="#BAC3DA" font-family="DejaVu Sans,sans-serif" font-size="18" letter-spacing="3">09  /  MAGISK</text>
-<rect x="667" y="294" width="90" height="45" rx="22.5" fill="#FFE280" fill-opacity=".09" stroke="#FFE280" stroke-opacity=".5"/>
-<text x="712" y="323" text-anchor="middle" fill="#FFE280" font-family="DejaVu Sans,sans-serif" font-weight="700" font-size="18">v1.0</text>
+<text x="74" y="324" fill="#BAC3DA" font-family="DejaVu Sans,sans-serif" font-size="18" letter-spacing="3">MAGISK</text>
 </svg>
