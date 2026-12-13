@@ -1,5 +1,7 @@
 # HyperOS Torch Hold — flashlight toggle on Power hold
 
+[![Telegram channel — HyperOS Lab](https://img.shields.io/badge/Telegram-Channel-229ED9?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_mods) [![Telegram chat — HyperOS Lab Chat](https://img.shields.io/badge/Telegram-Chat-167DB0?style=flat-square&logo=telegram&logoColor=white)](https://t.me/hyperoslab_chat)
+
 **[English](#english) · [Русская версия](#русская-версия)**
 
 <p align="center"><img src="cover.svg" width="680" alt="HyperOS Torch Hold cover"></p>
